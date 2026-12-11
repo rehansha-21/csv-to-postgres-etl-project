@@ -1,0 +1,8 @@
+Order ID,Order Date,Customer Name,City,Category,Quantity,Unit Price
+ORD-1001,2026-11-01,  aarav sharma ,hyderabad,Electronics,2,15000.50
+ORD-1002,02/11/2026,PRIYA NAIR,Bengaluru,Furniture,1,8500.00
+ORD-1002,02/11/2026,PRIYA NAIR,Bengaluru,Furniture,1,8500.00
+ORD-1003,2026-11-03,rohan verma,,Office Supplies,5,
+ORD-1004,2026-11-04,Sneha Reddy,  chennai  ,Electronics,-2,12000.00
+ORD-1005,2026-11-05,Vikram Rao,Vijayawada,Furniture,3,4200.75
+,2026-11-06,Unknown,Pune,Electronics,1,999.00
